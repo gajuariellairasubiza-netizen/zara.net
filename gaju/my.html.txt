@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>gaju's intro</title>
+	<style>
+		body{background-color: black;
+		}
+		h1{text-align: right;
+
+		}
+		p{size: 20px;
+
+		}
+	</style>
+</head>
+<body>
+<h1>more about me</h1>
+<p>real name gaju ariella IRASUBIZA</p>
+<h1>let's talk about goals</h1>
+<p>i want to be a fashion designer</p>
+<h1>talent</h1>
+<p>am good in singing i think am best than marina</p>
+<h1>place of residence</h1>
+<p>i don't like to share my location to anyone but the truth is i live near f1's house</p>
+<h1>so i hope you are interested of knowing more</h1>
+<p>but ican't exceed</p>
+</body>
+</html>
